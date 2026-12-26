@@ -1,6 +1,6 @@
 # Hi, I'm Pariya 👋
 
-**Data Analyst (Quality & Operations) in Berlin. For 6+ years I analysed quality KPIs (accuracy, precision, recall, AHT) for a global social media platform's Trust & Safety operations: finding where quality slipped, measuring why, and presenting the fix to management. Now I do the same with SQL, Python and dashboards.
+Data Analyst (Quality & Operations) in Berlin. For 6+ years I analysed quality KPIs (accuracy, precision, recall, AHT) for a global social media platform's Trust & Safety operations: finding where quality slipped, measuring why, and presenting the fix to management. Now I do the same with SQL, Python and dashboards.
 
 🔍 Looking for **Data Analyst** roles in Berlin or remote in Germany, especially where quality, risk, fraud or Trust & Safety data matters.
 
